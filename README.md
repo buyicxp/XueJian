@@ -21,7 +21,7 @@
 
 ### 直接使用
 
-从 [Releases](../../releases) 下载 `雪笺-1.0.0-win64.zip`，解压后双击 `雪笺.exe`，按 **Win + D** 回到桌面，用左键在雪地上拖动即可。
+从 [Releases](https://github.com/buyicxp/XueJian/releases/latest) 下载 `XueJian-1.0.0-win64.zip`，解压后双击 `雪笺.exe`，按 **Win + D** 回到桌面，用左键在雪地上拖动即可。
 
 > `AI` 文件夹必须和 `雪笺.exe` 放在同一目录。移动程序时整个文件夹一起复制。
 
