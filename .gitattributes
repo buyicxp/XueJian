@@ -1,0 +1,13 @@
+* text=auto
+
+*.cs   text eol=lf
+*.ps1  text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.manifest text eol=lf
+
+*.png  binary
+*.ico  binary
+*.onnx binary
+*.dll  binary
+*.exe  binary

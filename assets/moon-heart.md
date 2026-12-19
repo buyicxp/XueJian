@@ -1,0 +1,12 @@
+# 雪笺 · 月下心迹
+
+图标原画使用内置 image_gen 生成，背景透明。[原画](moon-heart.png) · [Windows 图标](moon-heart.ico)
+
+## 原始提示词
+
+Use case: logo-brand
+Asset type: one finished 1024x1024 Windows desktop app icon for a poetic interactive snow drawing application.
+Create one gorgeous, simple, memorable, tactile icon, viewed straight on, a perfectly square rounded squircle tile with generous corner radius, no perspective on the tile itself. Isolated on true transparent background, icon fills 96% of the canvas, narrow equal clear margins on all four sides. The only visible artwork is INSIDE the rounded tile. 
+Composition: an intimate moonlit view of soft fresh snow. The entire foreground, lower 70% of icon, is a gently rising, sweeping undulating pristine white powder snow slope lit with icy pale blue moonlight. The central hero is ONE VERY LARGE, unmistakably clear heart outline drawn by a fingertip in the snow, a single beautiful hand-drawn groove with a tiny expressive flick at the bottom tip. Place heart centered horizontally, optically centered a little below center of tile. It covers 67% of icon width and 53% of icon height. Intentionally slightly asymmetric and tilted, two bold full rounded lobes, heart interior remains pure untouched snow. The heart is a wide deeply RECESSED channel of rich saturated deep ultramarine and cobalt blue shadow with a bright white raised rim of pushed-up fluffy powder along the groove. Stroke thick and strongly contrasted, near 9 percent of tile width so it reads instantly at 32 pixels. Very subtle glints of snow crystals on the edge. The heart must look physically sculpted INTO soft snow. 
+Across the top 30% of tile above the rolling curved snow horizon is a deep sapphire to luminous periwinkle twilight sky, with a single small warm buttery gold glowing crescent moon towards upper left and just three little scattered white star specks on right. A single distant pale blue snowdrift curve at horizon. No other objects. 
+Art direction: high-end polished minimalist 3D illustrated app icon. Clean graphic silhouettes, silky light gradients, tactile snow shading. Enchanting, quiet, soft, elegant and modern, with strong small-scale legibility. Full bleed landscape to all tile edges, opaque sky and snow, transparent outside corners. No lettering, no logo text, no trees, no people, no tools, no pencil, no snowflake symbol, no frame, no border, no bevel, no other tiles or mockup, no shadow outside tile.

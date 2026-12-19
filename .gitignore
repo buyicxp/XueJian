@@ -1,0 +1,16 @@
+# 构建产物
+/雪笺.exe
+/*.exe
+/checks/verify.exe
+/checks/tmp/
+
+# 离线识别运行时与模型权重（体积过大，按 AI/README.md 获取）
+/AI/*.onnx
+/AI/*.dll
+
+# 编辑器与系统缓存
+.vs/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
